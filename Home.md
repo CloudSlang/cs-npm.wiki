@@ -11,6 +11,7 @@ Welcome to the cs-npm wiki!
 3. If behind a corporate proxy, setup the http proxy settings as follows (please mind the quotes):
 
 `  npm config set https-proxy "http://web-proxy.xxx.xxx.net:8080"`
+
 `  npm config set proxy "http://web-proxy.xxx.xxx.net:8080"`
 
 
